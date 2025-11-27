@@ -1,0 +1,15 @@
+@'
+node_modules
+.next
+.env
+.env.local
+.env.*.local
+dev.db
+data/*.json
+.DS_Store
+npm-debug.log
+yarn-error.log
+.vscode
+.idea
+*.log
+'@ > .gitignore
